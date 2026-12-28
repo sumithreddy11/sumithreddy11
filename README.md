@@ -1,7 +1,6 @@
 
 # Hi 👋 My name is Sumith
 
-### Final-Year Engineering Student and Embedded Developer
 
 Final Year Undergrad   at Amrita Vishwa Vidyapeetham, Bengaluru in Electronics and Computer Engineering. I enjoy exploring firmware and microcontrollers to understand how real-world systems work. I have worked on [projects](https://github.com/sumithreddy11?tab=repositories) in embedded systems, networking and machine learning.
 
