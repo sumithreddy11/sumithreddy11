@@ -1,17 +1,9 @@
-<p align="center">
-  <img src="icons/c.svg" height="72" alt="C">&nbsp;&nbsp;
-  <img src="icons/cplusplus.svg" height="72" alt="C++">&nbsp;&nbsp;
-  <img src="icons/stm32.svg" height="72" alt="STM32">&nbsp;&nbsp;
-  <img src="icons/arduino.svg" height="72" alt="Arduino">&nbsp;&nbsp;
-  <img src="icons/raspberrypi.svg" height="72" alt="Raspberry Pi">&nbsp;&nbsp;
-  <img src="icons/python.svg" height="72" alt="Python">
-</p>
 
 # Hi 👋 My name is Sumith
 
 ### Final-Year Engineering Student and Embedded Developer
 
-I am studying Electronics and Computer Engineering at Amrita Vishwa Vidyapeetham, Bengaluru, and will graduate in 2027. I enjoy exploring firmware and microcontrollers to understand how real-world systems work. I have worked on [projects](https://github.com/sumithreddy11?tab=repositories) in embedded systems, networking and machine learning.
+Final Year Undergrad   at Amrita Vishwa Vidyapeetham, Bengaluru in Electronics and Computer Engineering. I enjoy exploring firmware and microcontrollers to understand how real-world systems work. I have worked on [projects](https://github.com/sumithreddy11?tab=repositories) in embedded systems, networking and machine learning.
 
 - 🌍 I'm based in Bengaluru, India
 - 🖥️ See my portfolio at [sumithreddy11.netlify.app](https://sumithreddy11.netlify.app/)
