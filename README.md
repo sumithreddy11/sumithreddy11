@@ -7,7 +7,6 @@ Final Year Undergrad   at Amrita Vishwa Vidyapeetham, Bengaluru in Electronics a
 
 - 🌍 I'm based in Bengaluru, India
 - 🖥️ See my portfolio at [sumithreddy11.netlify.app](https://sumithreddy11.netlify.app/)
-- ✉️ You can contact me at [msraseb@gmail.com](mailto:msraseb@gmail.com)
 - 🧠 I'm currently learning ARM Cortex-M architecture
 - 🤝 I'm open to roles in **embedded systems**, **firmware** and **IoT**
 
@@ -35,6 +34,5 @@ Final Year Undergrad   at Amrita Vishwa Vidyapeetham, Bengaluru in Electronics a
 
 <p>
   <a href="https://www.linkedin.com/in/sumith-reddy-0087a3371/"><img src="icons/linkedin.svg" height="36" alt="LinkedIn"></a>&nbsp;&nbsp;
-  <a href="https://github.com/sumithreddy11"><img src="icons/github.svg" height="36" alt="GitHub"></a>&nbsp;&nbsp;
-  <a href="mailto:msraseb@gmail.com"><img src="icons/email.svg" height="36" alt="Email"></a>
+  <a href="https://github.com/sumithreddy11"><img src="icons/github.svg" height="36" alt="GitHub"></a>
 </p>
