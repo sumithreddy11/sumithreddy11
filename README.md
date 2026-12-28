@@ -24,15 +24,5 @@ Final Year Undergrad   at Amrita Vishwa Vidyapeetham, Bengaluru in Electronics a
   <img src="icons/arduino.svg" height="38" alt="Arduino" title="Arduino">&nbsp;
   <img src="icons/raspberrypi.svg" height="38" alt="Raspberry Pi" title="Raspberry Pi">&nbsp;
   <img src="icons/linux.svg" height="38" alt="Linux" title="Linux">&nbsp;
-  <img src="icons/git.svg" height="38" alt="Git" title="Git">&nbsp;
-  <img src="icons/wireshark.svg" height="38" alt="Wireshark" title="Wireshark">&nbsp;
-  <img src="icons/flask.svg" height="38" alt="Flask" title="Flask">&nbsp;
-  <img src="icons/sqlite.svg" height="38" alt="SQLite" title="SQLite">
-</p>
-
-## Socials 🤳
-
-<p>
-  <a href="https://www.linkedin.com/in/sumith-reddy-0087a3371/"><img src="icons/linkedin.svg" height="36" alt="LinkedIn"></a>&nbsp;&nbsp;
-  <a href="https://github.com/sumithreddy11"><img src="icons/github.svg" height="36" alt="GitHub"></a>
+  <img src="icons/wireshark.svg" height="38" alt="Wireshark" title="Wireshark">
 </p>
