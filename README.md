@@ -5,7 +5,7 @@
 Final Year Undergrad   at Amrita Vishwa Vidyapeetham, Bengaluru in Electronics and Computer Engineering. I enjoy exploring firmware and microcontrollers to understand how real-world systems work. I have worked on [projects](https://github.com/sumithreddy11?tab=repositories) in embedded systems, networking and machine learning.
 
 - 🌍 I'm based in Bengaluru, India
-- 🖥️ portfolio at [sumithreddy11.netlify.app](https://sumithreddy11.netlify.app/)
+- 🖥️ portfolio at [sumithreddy11.netlify.app](https://sumith11reddyna.netlify.app)
 - 🤝 I'm open to roles in **embedded systems**, **firmware** and **IoT**
 
 ![Profile views](https://komarev.com/ghpvc/?username=sumithreddy11&label=Profile%20views&color=0e75b6&style=flat)
